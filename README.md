@@ -39,7 +39,9 @@
 ### 五、使用说明
 - [使用说明](#五-使用说明)
 
-![openclaw](https://raw.githubusercontent.com/linxiangqian/awesome-openclaw-skills-zh/refs/heads/master/zsxq.jpg)
+
+![zxsq](https://github.com/user-attachments/assets/243fb0ac-e81d-4917-aadb-8c5ec5dc3b24)
+
 
 ---
 
