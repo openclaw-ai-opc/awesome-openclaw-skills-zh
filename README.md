@@ -40,9 +40,6 @@
 - [使用说明](#五-使用说明)
 
 
-![zxsq](https://github.com/user-attachments/assets/243fb0ac-e81d-4917-aadb-8c5ec5dc3b24)
-
-
 ---
 
 ## 一、办公自动化 📊
